@@ -1,0 +1,42 @@
+{
+  "model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp16.onnx",
+  "image": "E:\\learning\\gcjsjc\\4.4\\VOC2028\\JPEGImages\\000024.jpg",
+  "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\000024_result.jpg",
+  "count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "hat",
+      "confidence": 0.9478,
+      "box_xyxy": [
+        160.88,
+        25.88,
+        449.44,
+        396.0
+      ],
+      "image": "E:\\learning\\gcjsjc\\4.4\\VOC2028\\JPEGImages\\000024.jpg",
+      "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\000024_result.jpg"
+    }
+  ],
+  "images": [
+    {
+      "model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp16.onnx",
+      "image": "E:\\learning\\gcjsjc\\4.4\\VOC2028\\JPEGImages\\000024.jpg",
+      "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\000024_result.jpg",
+      "count": 1,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "hat",
+          "confidence": 0.9478,
+          "box_xyxy": [
+            160.88,
+            25.88,
+            449.44,
+            396.0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp16.onnx",
+  "image": "E:\\learning\\A-研究生毕业论文材料\\开题\\未命名绘图-第 6 页.png",
+  "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\未命名绘图-第 6 页_result.jpg",
+  "count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "hat",
+      "confidence": 0.3005,
+      "box_xyxy": [
+        101.77,
+        255.79,
+        331.43,
+        519.89
+      ],
+      "image": "E:\\learning\\A-研究生毕业论文材料\\开题\\未命名绘图-第 6 页.png",
+      "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\未命名绘图-第 6 页_result.jpg"
+    }
+  ],
+  "images": [
+    {
+      "model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp16.onnx",
+      "image": "E:\\learning\\A-研究生毕业论文材料\\开题\\未命名绘图-第 6 页.png",
+      "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\未命名绘图-第 6 页_result.jpg",
+      "count": 1,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "hat",
+          "confidence": 0.3005,
+          "box_xyxy": [
+            101.77,
+            255.79,
+            331.43,
+            519.89
+          ]
+        }
+      ]
+    }
+  ]
+}

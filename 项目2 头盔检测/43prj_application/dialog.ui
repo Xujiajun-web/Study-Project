@@ -1,0 +1,1510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1380</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>AI Desktop Tool</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_main">
+   <item>
+    <widget class="QTabWidget" name="mainTabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="annotationTab">
+      <attribute name="title">
+       <string>Annotation</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_annotationPage">
+       <property name="spacing">
+        <number>8</number>
+       </property>
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_topButtons">
+         <item>
+          <widget class="QPushButton" name="openFolderBtn">
+           <property name="text">
+            <string>Open Folder</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="prevBtn">
+           <property name="text">
+            <string>Previous</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="nextBtn">
+           <property name="text">
+            <string>Next</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveBtn">
+           <property name="text">
+            <string>Save</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteBtn">
+           <property name="text">
+            <string>Delete Box</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer_top">
+           <property name="orientation">
+            <enum>Qt::Orientation::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_content">
+         <property name="spacing">
+          <number>8</number>
+         </property>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_canvasHolder"/>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_rightPanel">
+           <property name="spacing">
+            <number>8</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="folderLabel">
+             <property name="text">
+              <string>Folder: (none)</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="labelInputTitle">
+             <property name="text">
+              <string>Label</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="labelEdit">
+             <property name="text">
+              <string>hat</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="annotationListTitle">
+             <property name="text">
+              <string>Annotations</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QListWidget" name="annotationListWidget"/>
+           </item>
+           <item>
+            <widget class="QLabel" name="imageInfoLabel">
+             <property name="text">
+              <string>Image: 0 / 0</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="mousePosLabel">
+             <property name="text">
+              <string>Mouse: (-, -)</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="statusLabel">
+             <property name="text">
+              <string>Status: Ready</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="verticalSpacer_bottom">
+             <property name="orientation">
+              <enum>Qt::Orientation::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="trainingTab">
+      <attribute name="title">
+       <string>Training</string>
+      </attribute>
+      <layout class="QHBoxLayout" name="horizontalLayout_trainingPage">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <item>
+        <layout class="QVBoxLayout" name="verticalLayout_trainingControls">
+         <property name="spacing">
+          <number>10</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="pythonPathTitle">
+           <property name="text">
+            <string>Python Executable</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayout_pythonPath">
+           <item>
+            <widget class="QLineEdit" name="pythonPathEdit">
+             <property name="text">
+              <string>python</string>
+             </property>
+             <property name="placeholderText">
+              <string>For example: python or C:/Python311/python.exe</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="browsePythonBtn">
+             <property name="text">
+              <string>Browse</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <widget class="QLabel" name="scriptPathTitle">
+           <property name="text">
+            <string>Training Script</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayout_scriptPath">
+           <item>
+            <widget class="QLineEdit" name="scriptPathEdit">
+             <property name="placeholderText">
+              <string>Select a Python training script</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="browseScriptBtn">
+             <property name="text">
+              <string>Browse</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <widget class="QLabel" name="datasetPathTitle">
+           <property name="text">
+            <string>Dataset Folder</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayout_datasetPath">
+           <item>
+            <widget class="QLineEdit" name="datasetPathEdit">
+             <property name="placeholderText">
+              <string>Select the annotated dataset folder</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="browseDatasetBtn">
+             <property name="text">
+              <string>Browse</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QFormLayout" name="formLayout_trainingParams">
+           <property name="labelAlignment">
+            <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+           </property>
+           <item row="0" column="0">
+            <widget class="QLabel" name="epochsLabel">
+             <property name="text">
+              <string>Epochs</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QSpinBox" name="epochsSpinBox">
+             <property name="minimum">
+              <number>1</number>
+             </property>
+             <property name="maximum">
+              <number>100000</number>
+             </property>
+             <property name="value">
+              <number>100</number>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="batchSizeLabel">
+             <property name="text">
+              <string>Batch Size</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QSpinBox" name="batchSizeSpinBox">
+             <property name="minimum">
+              <number>1</number>
+             </property>
+             <property name="maximum">
+              <number>4096</number>
+             </property>
+             <property name="value">
+              <number>16</number>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="imageSizeLabel">
+             <property name="text">
+              <string>Image Size</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QSpinBox" name="imageSizeSpinBox">
+             <property name="minimum">
+              <number>32</number>
+             </property>
+             <property name="maximum">
+              <number>4096</number>
+             </property>
+             <property name="singleStep">
+              <number>32</number>
+             </property>
+             <property name="value">
+              <number>640</number>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="learningRateLabel">
+             <property name="text">
+              <string>Learning Rate</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QDoubleSpinBox" name="learningRateSpinBox">
+             <property name="decimals">
+              <number>6</number>
+             </property>
+             <property name="minimum">
+              <double>0.000001000000000</double>
+             </property>
+             <property name="maximum">
+              <double>1.000000000000000</double>
+             </property>
+             <property name="singleStep">
+              <double>0.000500000000000</double>
+             </property>
+             <property name="value">
+              <double>0.005000000000000</double>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="0">
+            <widget class="QLabel" name="trainSplitLabel">
+             <property name="text">
+              <string>Train Split</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QLineEdit" name="trainSplitEdit">
+             <property name="text">
+              <string>train</string>
+             </property>
+             <property name="placeholderText">
+              <string>train</string>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="0">
+            <widget class="QLabel" name="valSplitLabel">
+             <property name="text">
+              <string>Val Split</string>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="1">
+            <widget class="QLineEdit" name="valSplitEdit">
+             <property name="text">
+              <string>val</string>
+             </property>
+             <property name="placeholderText">
+              <string>val</string>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="0">
+            <widget class="QLabel" name="valRatioLabel">
+             <property name="text">
+              <string>Val Ratio</string>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="1">
+            <widget class="QLineEdit" name="valRatioEdit">
+             <property name="text">
+              <string>0.2</string>
+             </property>
+             <property name="placeholderText">
+              <string>0.2</string>
+             </property>
+            </widget>
+           </item>
+           <item row="7" column="0">
+            <widget class="QLabel" name="deviceLabel">
+             <property name="text">
+              <string>Device</string>
+             </property>
+            </widget>
+           </item>
+           <item row="7" column="1">
+            <widget class="QComboBox" name="deviceComboBox">
+             <item>
+              <property name="text">
+               <string>cpu</string>
+              </property>
+             </item>
+             <item>
+              <property name="text">
+               <string>cuda</string>
+              </property>
+             </item>
+             <item>
+              <property name="text">
+               <string>cuda:0</string>
+              </property>
+             </item>
+            </widget>
+           </item>
+           <item row="8" column="0">
+            <widget class="QLabel" name="outputDirLabel">
+             <property name="text">
+              <string>Output Dir</string>
+             </property>
+            </widget>
+           </item>
+           <item row="8" column="1">
+            <widget class="QLineEdit" name="outputDirEdit">
+             <property name="placeholderText">
+              <string>Training output folder</string>
+             </property>
+            </widget>
+           </item>
+           <item row="9" column="0">
+            <widget class="QLabel" name="extraArgsLabel">
+             <property name="text">
+              <string>Extra Args</string>
+             </property>
+            </widget>
+           </item>
+           <item row="9" column="1">
+            <widget class="QLineEdit" name="extraArgsEdit">
+             <property name="placeholderText">
+              <string>For example: --weights best.pt</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayout_trainingButtons">
+           <item>
+            <widget class="QPushButton" name="startTrainingBtn">
+             <property name="text">
+              <string>Start Training</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="stopTrainingBtn">
+             <property name="text">
+              <string>Stop Training</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <widget class="QLabel" name="trainingStatusLabel">
+           <property name="text">
+            <string>Training status: idle</string>
+           </property>
+           <property name="wordWrap">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="verticalSpacer_trainingBottom">
+           <property name="orientation">
+            <enum>Qt::Orientation::Vertical</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>20</width>
+             <height>40</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QVBoxLayout" name="verticalLayout_trainingLog">
+         <item>
+          <widget class="QLabel" name="trainingLogTitle">
+           <property name="text">
+            <string>Training Log</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPlainTextEdit" name="trainingLogEdit">
+           <property name="readOnly">
+            <bool>true</bool>
+           </property>
+           <property name="placeholderText">
+            <string>Training output will be displayed here in real time...</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="deployTab">
+      <attribute name="title">
+       <string>Quantize &amp; Infer</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_deployPage">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <item>
+        <widget class="QGroupBox" name="quantGroupBox">
+         <property name="title">
+          <string>Model Quantization</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_quant">
+          <item row="0" column="0">
+           <widget class="QLabel" name="quantScriptLabel">
+            <property name="text">
+             <string>Quant Script</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="quantScriptPathEdit"/>
+          </item>
+          <item row="0" column="2">
+           <widget class="QPushButton" name="browseQuantScriptBtn">
+            <property name="text">
+             <string>Browse</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="trainedModelLabel">
+            <property name="text">
+             <string>Source Model</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="trainedModelPathEdit"/>
+          </item>
+          <item row="1" column="2">
+           <widget class="QPushButton" name="browseModelBtn">
+            <property name="text">
+             <string>Browse</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="calibrationDirLabel">
+            <property name="text">
+             <string>Calibration Dir</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QLineEdit" name="calibrationDirEdit"/>
+          </item>
+          <item row="2" column="2">
+           <widget class="QPushButton" name="browseCalibrationBtn">
+            <property name="text">
+             <string>Browse</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="quantOutputDirLabel">
+            <property name="text">
+             <string>Output Dir</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QLineEdit" name="quantOutputDirEdit"/>
+          </item>
+          <item row="3" column="2">
+           <widget class="QPushButton" name="browseQuantOutputDirBtn">
+            <property name="text">
+             <string>Browse</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="quantMethodLabel">
+            <property name="text">
+             <string>Method</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="quantMethodComboBox">
+            <item>
+             <property name="text">
+              <string>fp16</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>dynamic_int8</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>static_int8</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="4" column="2">
+           <widget class="QSpinBox" name="quantImageSizeSpinBox">
+            <property name="prefix">
+             <string>imgsz=</string>
+            </property>
+            <property name="minimum">
+             <number>32</number>
+            </property>
+            <property name="maximum">
+             <number>4096</number>
+            </property>
+            <property name="singleStep">
+             <number>32</number>
+            </property>
+            <property name="value">
+             <number>640</number>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QCheckBox" name="quantPerChannelCheckBox">
+            <property name="text">
+             <string>Per Channel</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QCheckBox" name="quantReduceRangeCheckBox">
+            <property name="text">
+             <string>Reduce Range</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="2">
+           <widget class="QSpinBox" name="quantCalibCountSpinBox">
+            <property name="prefix">
+             <string>calib=</string>
+            </property>
+            <property name="minimum">
+             <number>1</number>
+            </property>
+            <property name="maximum">
+             <number>10000</number>
+            </property>
+            <property name="value">
+             <number>128</number>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="quantCalibMethodLabel">
+            <property name="text">
+             <string>Calib Method</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QComboBox" name="quantCalibMethodComboBox">
+            <item>
+             <property name="text">
+              <string>percentile</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>entropy</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>minmax</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="6" column="2">
+           <layout class="QHBoxLayout" name="horizontalLayout_quantButtons">
+            <item>
+             <widget class="QPushButton" name="startQuantizationBtn">
+              <property name="text">
+               <string>Start Quantization</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="stopQuantizationBtn">
+              <property name="text">
+               <string>Stop</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="7" column="0" colspan="3">
+           <widget class="QLabel" name="quantCalibCountLabel">
+            <property name="text">
+             <string>Calibration image count controls how many representative images are sampled for static INT8 PTQ.</string>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="8" column="0" colspan="3">
+           <widget class="QProgressBar" name="quantProgressBar">
+            <property name="value">
+             <number>0</number>
+            </property>
+           </widget>
+          </item>
+          <item row="9" column="0" colspan="3">
+           <widget class="QLabel" name="quantStatusLabel">
+            <property name="text">
+             <string>Quantization status: idle</string>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="10" column="0" colspan="3">
+           <widget class="QPlainTextEdit" name="quantLogEdit">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+            <property name="placeholderText">
+             <string>Quantization progress and logs will be displayed here...</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="inferGroupBox">
+         <property name="title">
+          <string>Quantized Model Inference</string>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout_inferMain">
+          <item>
+           <layout class="QGridLayout" name="gridLayout_inferControls">
+            <item row="0" column="0">
+             <widget class="QLabel" name="quantizedModelLabel">
+              <property name="text">
+               <string>Quantized Model</string>
+              </property>
+             </widget>
+            </item>
+            <item row="0" column="1">
+             <widget class="QLineEdit" name="quantizedModelPathEdit"/>
+            </item>
+            <item row="0" column="2">
+             <widget class="QPushButton" name="browseQuantizedModelBtn">
+              <property name="text">
+               <string>Browse</string>
+              </property>
+             </widget>
+            </item>
+            <item row="1" column="0">
+             <widget class="QLabel" name="inferScriptLabel">
+              <property name="text">
+               <string>Infer Script</string>
+              </property>
+             </widget>
+            </item>
+            <item row="1" column="1">
+             <widget class="QLineEdit" name="inferScriptPathEdit"/>
+            </item>
+            <item row="1" column="2">
+             <widget class="QPushButton" name="browseInferScriptBtn">
+              <property name="text">
+               <string>Browse</string>
+              </property>
+             </widget>
+            </item>
+            <item row="2" column="0">
+             <widget class="QLabel" name="inferImageLabel">
+              <property name="text">
+               <string>Input Image</string>
+              </property>
+             </widget>
+            </item>
+            <item row="2" column="1">
+             <widget class="QLineEdit" name="inferImagePathEdit"/>
+            </item>
+            <item row="2" column="2">
+             <widget class="QPushButton" name="browseInferImageBtn">
+              <property name="text">
+               <string>Browse</string>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="0">
+             <widget class="QLabel" name="inferOutputDirLabel">
+              <property name="text">
+               <string>Output Dir</string>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="1">
+             <widget class="QLineEdit" name="inferOutputDirEdit"/>
+            </item>
+            <item row="3" column="2">
+             <widget class="QPushButton" name="browseInferOutputDirBtn">
+              <property name="text">
+               <string>Browse</string>
+              </property>
+             </widget>
+            </item>
+            <item row="4" column="0">
+             <widget class="QLabel" name="inferConfLabel">
+              <property name="text">
+               <string>Confidence</string>
+              </property>
+             </widget>
+            </item>
+            <item row="4" column="1">
+             <widget class="QDoubleSpinBox" name="inferConfSpinBox">
+              <property name="decimals">
+               <number>2</number>
+              </property>
+              <property name="minimum">
+               <double>0.010000000000000</double>
+              </property>
+              <property name="maximum">
+               <double>0.990000000000000</double>
+              </property>
+              <property name="singleStep">
+               <double>0.050000000000000</double>
+              </property>
+              <property name="value">
+               <double>0.250000000000000</double>
+              </property>
+             </widget>
+            </item>
+            <item row="4" column="2">
+             <widget class="QSpinBox" name="inferImageSizeSpinBox">
+              <property name="prefix">
+               <string>imgsz=</string>
+              </property>
+              <property name="minimum">
+               <number>32</number>
+              </property>
+              <property name="maximum">
+               <number>4096</number>
+              </property>
+              <property name="singleStep">
+               <number>32</number>
+              </property>
+              <property name="value">
+               <number>640</number>
+              </property>
+             </widget>
+            </item>
+            <item row="5" column="0">
+             <widget class="QLabel" name="inferIouLabel">
+              <property name="text">
+               <string>IoU</string>
+              </property>
+             </widget>
+            </item>
+            <item row="5" column="1">
+             <widget class="QDoubleSpinBox" name="inferIouSpinBox">
+              <property name="decimals">
+               <number>2</number>
+              </property>
+              <property name="minimum">
+               <double>0.050000000000000</double>
+              </property>
+              <property name="maximum">
+               <double>0.990000000000000</double>
+              </property>
+              <property name="singleStep">
+               <double>0.050000000000000</double>
+              </property>
+              <property name="value">
+               <double>0.450000000000000</double>
+              </property>
+             </widget>
+            </item>
+            <item row="5" column="2">
+             <widget class="QComboBox" name="inferDeviceComboBox">
+              <item>
+               <property name="text">
+                <string>cpu</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>cuda</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>cuda:0</string>
+               </property>
+              </item>
+             </widget>
+            </item>
+            <item row="6" column="0" colspan="3">
+             <layout class="QHBoxLayout" name="horizontalLayout_inferButtons">
+              <item>
+               <widget class="QPushButton" name="startInferenceBtn">
+                <property name="text">
+                 <string>Start Inference</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="cppInferenceBtn">
+                <property name="text">
+                 <string>Start C++ Inference</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="stopInferenceBtn">
+                <property name="text">
+                 <string>Stop</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item row="7" column="0" colspan="3">
+             <widget class="QLabel" name="inferenceStatusLabel">
+              <property name="text">
+               <string>Inference status: idle</string>
+              </property>
+              <property name="wordWrap">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+            <item row="8" column="0" colspan="3">
+             <widget class="QPlainTextEdit" name="inferenceLogEdit">
+              <property name="readOnly">
+               <bool>true</bool>
+              </property>
+              <property name="placeholderText">
+               <string>Inference process log will be displayed here...</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_inferResult">
+            <item>
+             <widget class="QLabel" name="inferenceImageTitle">
+              <property name="text">
+               <string>Result Image</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="inferenceImageLabel">
+              <property name="minimumSize">
+               <size>
+                <width>360</width>
+                <height>240</height>
+               </size>
+              </property>
+              <property name="frameShape">
+               <enum>QFrame::Shape::StyledPanel</enum>
+              </property>
+              <property name="text">
+               <string>Inference result image will be shown here.</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignmentFlag::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="inferenceResultTitle">
+              <property name="text">
+               <string>Result Summary</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPlainTextEdit" name="inferenceResultEdit">
+              <property name="readOnly">
+               <bool>true</bool>
+              </property>
+              <property name="placeholderText">
+               <string>Structured inference result will be shown here...</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="datasetManagerTab">
+      <attribute name="title">
+       <string>Dataset Manager</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_datasetManager">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="datasetOverviewLabel">
+         <property name="text">
+          <string>Open an image folder to manage annotations.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_datasetButtons">
+         <item>
+          <widget class="QPushButton" name="refreshDatasetBtn">
+           <property name="text">
+            <string>Refresh Dataset</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="openLabelsFolderBtn">
+           <property name="text">
+            <string>Open Labels Folder</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteCurrentLabelFileBtn">
+           <property name="text">
+            <string>Delete Current Label File</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer_datasetButtons">
+           <property name="orientation">
+            <enum>Qt::Orientation::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QSplitter" name="datasetSplitter">
+         <property name="orientation">
+          <enum>Qt::Orientation::Vertical</enum>
+         </property>
+         <widget class="QWidget" name="datasetTablesPanel">
+          <layout class="QVBoxLayout" name="verticalLayout_datasetTablesPanel">
+           <property name="spacing">
+            <number>8</number>
+           </property>
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>0</number>
+           </property>
+           <property name="rightMargin">
+            <number>0</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="datasetImageTableTitle">
+             <property name="text">
+              <string>Annotated Images</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="datasetImageTable">
+             <property name="editTriggers">
+              <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+             </property>
+             <property name="alternatingRowColors">
+              <bool>true</bool>
+             </property>
+             <property name="selectionMode">
+              <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+             </property>
+             <property name="selectionBehavior">
+              <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+             </property>
+             <column>
+              <property name="text">
+               <string>Image</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Status</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Boxes</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Labels</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="datasetClassTableTitle">
+             <property name="text">
+              <string>Class Summary</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="datasetClassTable">
+             <property name="editTriggers">
+              <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+             </property>
+             <property name="alternatingRowColors">
+              <bool>true</bool>
+             </property>
+             <property name="selectionBehavior">
+              <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+             </property>
+             <column>
+              <property name="text">
+               <string>Class</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Box Count</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="datasetPreviewPanel">
+          <layout class="QVBoxLayout" name="verticalLayout_datasetPreviewPanel">
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>0</number>
+           </property>
+           <property name="rightMargin">
+            <number>0</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="datasetPreviewLabel">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>320</height>
+              </size>
+             </property>
+             <property name="text">
+              <string>Current labeled image preview will be shown here.</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignmentFlag::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="trainingMetricsTab">
+      <attribute name="title">
+       <string>Training Metrics</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_trainingMetrics">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="trainingMetricsLabel">
+         <property name="text">
+          <string>Training metrics will appear after a YOLO run finishes.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="refreshTrainingMetricsBtn">
+         <property name="text">
+          <string>Refresh Training Metrics</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QSplitter" name="trainingMetricsSplitter">
+         <property name="orientation">
+          <enum>Qt::Orientation::Vertical</enum>
+         </property>
+         <widget class="QWidget" name="trainingMetricsTablePanel">
+          <layout class="QVBoxLayout" name="verticalLayout_trainingMetricsTablePanel">
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>0</number>
+           </property>
+           <property name="rightMargin">
+            <number>0</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <item>
+            <widget class="QTableWidget" name="trainingMetricsTable">
+             <property name="editTriggers">
+              <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+             </property>
+             <property name="alternatingRowColors">
+              <bool>true</bool>
+             </property>
+             <property name="selectionBehavior">
+              <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+             </property>
+             <column>
+              <property name="text">
+               <string>Metric</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Value</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="trainingResultsImagePanel">
+          <layout class="QVBoxLayout" name="verticalLayout_trainingResultsImagePanel">
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>0</number>
+           </property>
+           <property name="rightMargin">
+            <number>0</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="trainingResultsImageLabel">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>320</height>
+              </size>
+             </property>
+             <property name="text">
+              <string>Training curves will be shown here.</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignmentFlag::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="resultsTab">
+      <attribute name="title">
+       <string>Results</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_results">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="statsOverviewLabel">
+         <property name="text">
+          <string>No inference statistics yet.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="classStatsLabel">
+         <property name="text">
+          <string>Class statistics will appear after inference.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="refreshStatisticsBtn">
+         <property name="text">
+          <string>Refresh Statistics</string>
+         </property>
+        </widget>
+       </item>
+        <item>
+         <widget class="QSplitter" name="resultsSplitter">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <widget class="QWidget" name="resultsTablePanel">
+           <layout class="QVBoxLayout" name="verticalLayout_resultsTablePanel">
+            <property name="spacing">
+             <number>6</number>
+            </property>
+            <property name="leftMargin">
+             <number>0</number>
+            </property>
+            <property name="topMargin">
+             <number>0</number>
+            </property>
+            <property name="rightMargin">
+             <number>0</number>
+            </property>
+            <property name="bottomMargin">
+             <number>0</number>
+            </property>
+            <item>
+             <widget class="QLabel" name="resultsTableTitle">
+              <property name="text">
+               <string>Recent detection records</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QTableWidget" name="resultsTable">
+              <property name="editTriggers">
+               <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+              </property>
+              <property name="alternatingRowColors">
+               <bool>true</bool>
+              </property>
+              <property name="selectionBehavior">
+               <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+              </property>
+              <column>
+               <property name="text">
+                <string>Time</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>Image</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>Class</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>Confidence</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>Box x1</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>Box y1</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>Box x2</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>Box y2</string>
+               </property>
+              </column>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="resultsPreviewPanel">
+           <layout class="QVBoxLayout" name="verticalLayout_resultsPreviewPanel">
+            <property name="spacing">
+             <number>6</number>
+            </property>
+            <property name="leftMargin">
+             <number>0</number>
+            </property>
+            <property name="topMargin">
+             <number>0</number>
+            </property>
+            <property name="rightMargin">
+             <number>0</number>
+            </property>
+            <property name="bottomMargin">
+             <number>0</number>
+            </property>
+            <item>
+             <widget class="QLabel" name="resultsPreviewTitle">
+              <property name="text">
+               <string>Selected result preview</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="resultsPreviewLabel">
+              <property name="minimumSize">
+               <size>
+                <width>0</width>
+                <height>260</height>
+               </size>
+              </property>
+              <property name="text">
+               <string>Select a result row to preview image and detections.</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignmentFlag::AlignCenter</set>
+              </property>
+              <property name="wordWrap">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

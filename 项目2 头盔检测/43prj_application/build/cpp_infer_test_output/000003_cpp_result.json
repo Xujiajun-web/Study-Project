@@ -1,0 +1,87 @@
+{
+    "backend": "cpp_onnxruntime",
+    "count": 6,
+    "detections": [
+        {
+            "box_xyxy": [
+                313.34,
+                49.81,
+                361.73,
+                117.54
+            ],
+            "class_id": 0,
+            "class_name": "hat",
+            "confidence": 0.8389,
+            "image": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/training_output/yolo_dataset/images/train/000003.jpg",
+            "result_image": "E:/learning/gcjsjc/4.4/43prj_application/build/cpp_infer_test_output/000003_cpp_result.jpg"
+        },
+        {
+            "box_xyxy": [
+                294.3,
+                113.81,
+                421.83,
+                267.56
+            ],
+            "class_id": 0,
+            "class_name": "hat",
+            "confidence": 0.7445,
+            "image": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/training_output/yolo_dataset/images/train/000003.jpg",
+            "result_image": "E:/learning/gcjsjc/4.4/43prj_application/build/cpp_infer_test_output/000003_cpp_result.jpg"
+        },
+        {
+            "box_xyxy": [
+                351.27,
+                47.94,
+                421.65,
+                121.49
+            ],
+            "class_id": 0,
+            "class_name": "hat",
+            "confidence": 0.7172,
+            "image": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/training_output/yolo_dataset/images/train/000003.jpg",
+            "result_image": "E:/learning/gcjsjc/4.4/43prj_application/build/cpp_infer_test_output/000003_cpp_result.jpg"
+        },
+        {
+            "box_xyxy": [
+                244.52,
+                69.19,
+                281.78,
+                124.44
+            ],
+            "class_id": 0,
+            "class_name": "hat",
+            "confidence": 0.5994,
+            "image": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/training_output/yolo_dataset/images/train/000003.jpg",
+            "result_image": "E:/learning/gcjsjc/4.4/43prj_application/build/cpp_infer_test_output/000003_cpp_result.jpg"
+        },
+        {
+            "box_xyxy": [
+                279.95,
+                69.53,
+                324.4,
+                129.32
+            ],
+            "class_id": 0,
+            "class_name": "hat",
+            "confidence": 0.4704,
+            "image": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/training_output/yolo_dataset/images/train/000003.jpg",
+            "result_image": "E:/learning/gcjsjc/4.4/43prj_application/build/cpp_infer_test_output/000003_cpp_result.jpg"
+        },
+        {
+            "box_xyxy": [
+                60.65,
+                23.71,
+                123.74,
+                68.62
+            ],
+            "class_id": 0,
+            "class_name": "hat",
+            "confidence": 0.3438,
+            "image": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/training_output/yolo_dataset/images/train/000003.jpg",
+            "result_image": "E:/learning/gcjsjc/4.4/43prj_application/build/cpp_infer_test_output/000003_cpp_result.jpg"
+        }
+    ],
+    "image": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/training_output/yolo_dataset/images/train/000003.jpg",
+    "model": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/quantization_output/best_fp32.onnx",
+    "result_image": "E:/learning/gcjsjc/4.4/43prj_application/build/cpp_infer_test_output/000003_cpp_result.jpg"
+}

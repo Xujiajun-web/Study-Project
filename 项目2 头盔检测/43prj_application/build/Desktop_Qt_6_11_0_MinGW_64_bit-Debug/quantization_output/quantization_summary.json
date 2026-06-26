@@ -1,0 +1,15 @@
+{
+  "source_model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\training_output\\yolo_run\\weights\\best.pt",
+  "fp32_onnx": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp32.onnx",
+  "quantized_model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp16.onnx",
+  "method": "fp16",
+  "imgsz": 640,
+  "opset": 13,
+  "calibration_images_found": 0,
+  "calibration_images_used": 0,
+  "calibration_method": "",
+  "calibration_preprocess": "",
+  "quant_format": "float16",
+  "per_channel": true,
+  "reduce_range": false
+}

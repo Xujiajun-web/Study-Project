@@ -1,0 +1,8 @@
+{
+  "class_to_idx": {
+    "hat": 0
+  },
+  "idx_to_class": {
+    "0": "hat"
+  }
+}

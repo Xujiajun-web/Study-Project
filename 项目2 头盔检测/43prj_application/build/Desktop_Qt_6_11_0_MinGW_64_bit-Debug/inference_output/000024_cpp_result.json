@@ -1,0 +1,9 @@
+{
+    "backend": "cpp_onnxruntime",
+    "count": 0,
+    "detections": [
+    ],
+    "image": "E:/learning/gcjsjc/4.4/VOC2028/JPEGImages/000024.jpg",
+    "model": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/quantization_output/best_fp16.onnx",
+    "result_image": "E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/inference_output/000024_cpp_result.jpg"
+}

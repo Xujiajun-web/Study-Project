@@ -1,0 +1,16 @@
+{
+  "model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp16.onnx",
+  "image": "E:\\learning\\gcjsjc\\4.4\\VOC2028\\JPEGImages\\000000.jpg",
+  "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\000000_result.jpg",
+  "count": 0,
+  "detections": [],
+  "images": [
+    {
+      "model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp16.onnx",
+      "image": "E:\\learning\\gcjsjc\\4.4\\VOC2028\\JPEGImages\\000000.jpg",
+      "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\000000_result.jpg",
+      "count": 0,
+      "detections": []
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+E:\APP\QT\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\cmTC_00c5d.dir/objects.a
+E:\APP\QT\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\cmTC_00c5d.dir/objects.a @CMakeFiles\cmTC_00c5d.dir\objects1.rsp
+E:\APP\QT\Tools\mingw1310_64\bin\g++.exe -Wl,--whole-archive CMakeFiles\cmTC_00c5d.dir/objects.a -Wl,--no-whole-archive -o cmTC_00c5d.exe -Wl,--out-implib,libcmTC_00c5d.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_00c5d.dir\linkLibs.rsp

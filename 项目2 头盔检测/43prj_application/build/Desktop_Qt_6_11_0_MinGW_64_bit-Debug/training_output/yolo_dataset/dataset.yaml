@@ -1,0 +1,4 @@
+path: E:/learning/gcjsjc/4.4/43prj_application/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/training_output/yolo_dataset
+train: images/train
+val: images/val
+names: ["hat"]

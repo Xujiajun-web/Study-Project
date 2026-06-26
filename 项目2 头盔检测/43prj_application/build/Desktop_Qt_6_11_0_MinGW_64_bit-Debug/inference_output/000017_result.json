@@ -1,0 +1,30 @@
+{
+  "model": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\quantization_output\\best_fp16.onnx",
+  "image": "E:\\learning\\gcjsjc\\4.4\\VOC2028\\JPEGImages\\000017.jpg",
+  "result_image": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\inference_output\\000017_result.jpg",
+  "count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "hat",
+      "confidence": 0.9663,
+      "box_xyxy": [
+        0.0,
+        52.42,
+        223.65,
+        321.41
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "hat",
+      "confidence": 0.9595,
+      "box_xyxy": [
+        306.04,
+        9.56,
+        450.63,
+        182.51
+      ]
+    }
+  ]
+}

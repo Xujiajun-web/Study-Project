@@ -1,0 +1,19 @@
+{
+  "framework": "ultralytics_yolo",
+  "dataset_root": "E:\\learning\\gcjsjc\\4.4\\VOC2028",
+  "prepared_dataset_yaml": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\training_output\\yolo_dataset\\dataset.yaml",
+  "output_dir": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\training_output",
+  "save_dir": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\training_output\\yolo_run",
+  "model": "yolov8n.pt",
+  "epochs": 50,
+  "batch_size": 32,
+  "image_size": 640,
+  "learning_rate": 0.005,
+  "device": "0",
+  "classes": {
+    "0": "hat"
+  },
+  "best_weights": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\training_output\\yolo_run\\weights\\best.pt",
+  "last_weights": "E:\\learning\\gcjsjc\\4.4\\43prj_application\\build\\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\\training_output\\yolo_run\\weights\\last.pt",
+  "elapsed_seconds": 2503.447952270508
+}

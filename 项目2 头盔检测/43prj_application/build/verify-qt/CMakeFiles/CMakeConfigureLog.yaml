@@ -1,0 +1,90 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/APP/QT/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/APP/QT/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "E:/APP/QT/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/APP/QT/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: E:/APP/QT/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        E:/learning/gcjsjc/4.4/43prj_application/build/verify-qt/CMakeFiles/3.30.5/CompilerIdCXX/a.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "E:/APP/QT/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "E:/APP/QT/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "E:/learning/gcjsjc/4.4/43prj_application/build/verify-qt/CMakeFiles/CMakeScratch/TryCompile-6eufsi"
+      binary: "E:/learning/gcjsjc/4.4/43prj_application/build/verify-qt/CMakeFiles/CMakeScratch/TryCompile-6eufsi"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'E:/learning/gcjsjc/4.4/43prj_application/build/verify-qt/CMakeFiles/CMakeScratch/TryCompile-6eufsi'
+        
+        Run Build Command(s): E:/APP/QT/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 E:/APP/QT/Tools/mingw1310_64/bin/mingw32-make.exe -f Makefile cmTC_bfbcf/fast
+        mingw32-make.exe: Makefile: No such file or directory
+        mingw32-make.exe: *** No rule to make target 'Makefile'.  Stop.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "E:/APP/QT/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Check for working CXX compiler: E:/APP/QT/Tools/mingw1310_64/bin/g++.exe"
+    directories:
+      source: "E:/learning/gcjsjc/4.4/43prj_application/build/verify-qt/CMakeFiles/CMakeScratch/TryCompile-km8m4v"
+      binary: "E:/learning/gcjsjc/4.4/43prj_application/build/verify-qt/CMakeFiles/CMakeScratch/TryCompile-km8m4v"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'E:/learning/gcjsjc/4.4/43prj_application/build/verify-qt/CMakeFiles/CMakeScratch/TryCompile-km8m4v'
+        
+        Run Build Command(s): E:/APP/QT/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 E:/APP/QT/Tools/mingw1310_64/bin/mingw32-make.exe -f Makefile cmTC_00c5d/fast
+        mingw32-make.exe: Makefile: No such file or directory
+        mingw32-make.exe: *** No rule to make target 'Makefile'.  Stop.
+        
+      exitCode: 2
+...
